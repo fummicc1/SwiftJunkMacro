@@ -124,3 +124,7 @@ swift build
 swift test
 swift run SwiftJunkMacroClient
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
